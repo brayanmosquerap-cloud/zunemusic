@@ -1,0 +1,6 @@
+{
+  "name": "Zune Android — Paso 1 Arquitectura & Prototipo",
+  "description": "Reproductor de música híbrido (Online + Offline) para Android con Kotlin, Jetpack Compose, Media3 y Android Auto bajo estética editorial Zune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

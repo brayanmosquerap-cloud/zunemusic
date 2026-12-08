@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-zune-magenta: #E91E63;
+  --color-zune-magenta-deep: #C2185B;
+  --color-zune-orange: #FF7043;
+  --color-zune-orange-warm: #FF8A00;
+  --color-zune-tint: #FFF0F5;
+  --color-zune-surface: #F8F8FA;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #18181B;
+  }
+}
+
+.zune-gradient {
+  background: linear-gradient(135deg, #E91E63 0%, #F0475A 48%, #FF8A00 100%);
+}
+
+.zune-gradient-bar {
+  background: linear-gradient(90deg, #E91E63 0%, #FF7043 65%, #FF8A00 100%);
+}
+
+.zune-gradient-text {
+  background: linear-gradient(90deg, #D81B60 0%, #FF7043 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.zune-play-glow {
+  box-shadow: 0 12px 28px -6px rgba(233, 30, 99, 0.42), 0 4px 12px -2px rgba(255, 112, 67, 0.32);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes eqPulse {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar-1 {
+  animation: eqPulse 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+.eq-bar-2 {
+  animation: eqPulse 0.65s ease-in-out infinite 0.18s;
+  transform-origin: center;
+}
+.eq-bar-3 {
+  animation: eqPulse 0.8s ease-in-out infinite 0.32s;
+  transform-origin: center;
+}
+.eq-bar-4 {
+  animation: eqPulse 0.72s ease-in-out infinite 0.1s;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eq-bar-1, .eq-bar-2, .eq-bar-3, .eq-bar-4 {
+    animation: none;
+  }
+}

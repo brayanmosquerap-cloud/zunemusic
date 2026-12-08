@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zune</string>
+    <string name="download_channel_name">Descargas offline</string>
+    <string name="download_channel_description">Progreso de descargas y caché de audio para reproducción sin conexión</string>
+</resources>
